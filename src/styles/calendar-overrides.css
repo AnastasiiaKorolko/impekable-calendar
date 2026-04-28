@@ -1,0 +1,171 @@
+
+.rbc-calendar {
+  font-family: var(--font) !important;
+  height: 100%;
+}
+
+.rbc-header {
+  padding: 8px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border);
+  background: var(--white);
+}
+
+.rbc-month-view {
+  border: none;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.rbc-month-row {
+  border-color: var(--border);
+}
+
+.rbc-day-bg {
+  border-color: var(--border);
+}
+
+.rbc-off-range-bg {
+  background: #fafafa;
+}
+
+.rbc-today {
+  background: var(--blue-light);
+}
+
+.rbc-date-cell {
+  padding: 5px 8px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+.rbc-date-cell.rbc-now a {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.rbc-event {
+  border-radius: var(--radius-sm) !important;
+  border: none !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  padding: 2px 6px !important;
+  cursor: pointer !important;
+}
+
+.rbc-event:focus {
+  outline: 2px solid rgba(74, 144, 217, 0.5) !important;
+  outline-offset: 1px !important;
+}
+
+.rbc-event-label {
+  font-size: 11px !important;
+}
+
+.rbc-show-more {
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.rbc-toolbar {
+  display: none !important;
+}
+
+.rbc-time-view {
+  border: none;
+}
+
+.rbc-time-header {
+  border-color: var(--border);
+}
+
+.rbc-time-content {
+  border-color: var(--border);
+}
+
+.rbc-timeslot-group {
+  border-color: var(--border);
+  min-height: 44px;
+}
+
+.rbc-time-slot {
+  border-color: #f3f4f6;
+}
+
+.rbc-time-gutter .rbc-timeslot-group {
+  border: none;
+}
+
+.rbc-time-gutter .rbc-time-slot {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-align: right;
+  padding-right: 8px;
+}
+
+.rbc-current-time-indicator {
+  background: var(--blue);
+  height: 2px;
+}
+
+.rbc-current-time-indicator::before {
+  content: '';
+  position: absolute;
+  left: -4px;
+  top: -3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+.rbc-allday-cell {
+  border-color: var(--border);
+}
+
+.rbc-agenda-view table {
+  border: none;
+}
+
+.rbc-agenda-date-cell,
+.rbc-agenda-time-cell {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.rbc-agenda-event-cell {
+  font-size: 13px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.rbc-agenda-empty {
+  padding: 24px;
+  color: var(--text-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.rbc-addons-dnd-drag-preview {
+  opacity: 0.65;
+}
+
+.rbc-addons-dnd-over {
+  background: rgba(74, 144, 217, 0.07);
+}
+
+.rbc-addons-dnd-resizable-month-event {
+  display: flex;
+}
+
+.rbc-addons-dnd-resize-month-event-anchor {
+  cursor: ew-resize;
+}
